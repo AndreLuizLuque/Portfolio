@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Segurança: CSP restritiva (somente recursos próprios, Google Fonts e a imagem de fundo do Pixabay) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://cdn.pixabay.com; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>André Luiz Luque | Desenvolvedor Full Stack Júnior, IA e Automação</title>
     <meta name="description" content="Portfólio de André Luiz Luque Sardella - Desenvolvedor Web e Full Stack Júnior com JavaScript, Node.js, integração de APIs, inteligência artificial e automação com n8n.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -590,7 +593,7 @@
                             <span class="skill-name">JavaScript</span>
                         </div>
                     </div>
-                    <div class="soft-skills-grid" style="margin-top: 20px;">
+                    <div class="soft-skills-grid spaced">
                         <div class="soft-skill">Interfaces Web</div>
                         <div class="soft-skill">Responsividade</div>
                         <div class="soft-skill">Aplicações Web</div>
@@ -682,7 +685,7 @@
                             <span class="skill-name">VS Code</span>
                         </div>
                     </div>
-                    <div class="soft-skills-grid" style="margin-top: 20px;">
+                    <div class="soft-skills-grid spaced">
                         <div class="soft-skill">Claude via Terminal</div>
                         <div class="soft-skill">Desenvolvimento Assistido por IA</div>
                     </div>

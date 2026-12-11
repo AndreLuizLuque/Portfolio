@@ -961,6 +961,10 @@ h1, h2, h3, h4 {
     gap: 12px;
 }
 
+.soft-skills-grid.spaced {
+    margin-top: 20px;
+}
+
 .soft-skill {
     font-size: 0.85rem;
     padding: 10px 16px;
