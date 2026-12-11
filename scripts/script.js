@@ -101,7 +101,7 @@ function setActiveNav() {
 window.addEventListener('scroll', setActiveNav);
 
 // ===== Animação de Digitação =====
-const words = ['Full Stack', 'Frontend', 'Backend', 'Web'];
+const words = ['Full Stack Júnior', 'Front-end', 'Back-end', 'Web', 'com IA e Automação'];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
