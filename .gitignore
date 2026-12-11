@@ -1,5 +1,8 @@
-# Environment variables
-.env*.local
+# Environment variables e segredos
+.env
+.env.*
+*.pem
+*.key
 
 # Common ignores
 node_modules/
