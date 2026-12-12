@@ -623,6 +623,34 @@ h1, h2, h3, h4 {
 
 .about-image {
     position: relative;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+}
+
+/* A foto cresce para que a caixa de informações termine na mesma linha do botão da coluna ao lado */
+.about-image .image-frame {
+    flex: 1;
+    display: flex;
+}
+
+.about-image .image-placeholder {
+    flex: 1;
+    aspect-ratio: auto;
+}
+
+.about-image .image-placeholder img {
+    height: 100%;
+}
+
+.about-image .about-details {
+    margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+    .about-image .image-placeholder {
+        aspect-ratio: 4/5;
+    }
 }
 
 .image-frame {
@@ -707,6 +735,32 @@ h1, h2, h3, h4 {
     margin: 32px 0;
 }
 
+/* Os objetivos preenchem a altura restante para terminar alinhados com a coluna da foto */
+.about-text {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+}
+
+.about-text p:last-of-type {
+    margin-bottom: 0;
+}
+
+.about-future:last-child {
+    margin-bottom: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-future:last-child .future-list {
+    flex: 1;
+}
+
+.about-future:last-child .future-list li {
+    flex: 1;
+}
+
 .about-future h4 {
     font-size: 1.1rem;
     margin-bottom: 16px;
@@ -739,6 +793,51 @@ h1, h2, h3, h4 {
 
 .future-icon {
     font-size: 1.2rem;
+    width: 28px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+/* Experiência Profissional (reaproveita .certifications / .cert-item) */
+.certifications.experience {
+    margin-top: 60px;
+}
+
+.certifications.experience .cert-grid {
+    grid-template-columns: 1.6fr 1fr;
+    align-items: stretch;
+}
+
+@media (max-width: 768px) {
+    .certifications.experience .cert-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.exp-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.exp-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.exp-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--primary);
 }
 
 /* ===== Seção Projetos ===== */
@@ -948,6 +1047,9 @@ h1, h2, h3, h4 {
 .skill-icon.git { color: #f05032; }
 .skill-icon.github-icon { color: var(--text-primary); }
 .skill-icon.vscode { color: #007acc; }
+.skill-icon.claude { color: #d97757; }
+.skill-icon.gemini { color: #4e8cff; }
+.skill-icon.chatgpt { color: var(--text-primary); }
 
 .skill-name {
     font-size: 0.85rem;
